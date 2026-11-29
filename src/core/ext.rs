@@ -834,17 +834,17 @@ pub trait CoreExt: Sync + Send + std::fmt::Debug + private::Sealed {
     The _Carter factor_ `kc` describes the effect of non-smooth (e.g., slotted)
     air gaps contours on the magnetic resistance / reluctance of the air gap.
     The magnetically effective air gap width can be calculated as
-    `kc_stator_core * kc_rotor_core * geometrical_air_gap` with both factors
+    `kc_stator_core * kc_rotor_core * geometric_air_gap` with both factors
     being equal to or larger than 1.
 
     The exact implementation of the Carter factor calculation depends on the
     [`AirGap`] itself, hence this method forwards to [`AirGap::carter_factor`],
-    using `self` as the second argument and `geometrical_air_gap` as the third. See
+    using `self` as the second argument and `geometric_air_gap` as the third. See
     the docstring of [`AirGap::carter_factor`] for details and examples.
      */
-    fn carter_factor(&self, geometrical_air_gap: Length) -> f64 {
+    fn carter_factor(&self, geometric_air_gap: Length) -> f64 {
         self.air_gap()
-            .carter_factor(self.as_core_ref(), geometrical_air_gap)
+            .carter_factor(self.as_core_ref(), geometric_air_gap)
     }
 
     /// Returns the discretization / number of segments of the core.
