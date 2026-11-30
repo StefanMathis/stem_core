@@ -117,14 +117,11 @@ impl From<NotContained> for AssemblyFailureReason {
 }
 
 /**
-A sealed trait providing shared functionality for all core types:
-[`LinCore`](crate::core::LinCore), [`RotCore`](crate::core::RotCore), and the
-[`Core`](crate::core::Core) and [`CoreRef`] enums.
-
-The main purpose of this trait is to provide a common interface for all core
-types, allowing for polymorphic behavior and code reuse. It is sealed to prevent
-external implementations, ensuring that only the intended core types can
-implement it.
+A sealed trait providing a common interface for all core types:
+[`LinCore`](crate::core::LinCore), [`RotCore`](crate::core::RotCore), and
+the [`Core`](crate::core::Core) and [`CoreRef`] enums. It enables polymorphic
+access to shared core functionality while restricting implementations to
+the intended core types.
 
 Some of the trait methods require different implementations depending on the
 [`AirGap`] or [`FluxBarrier`] of the core. These methods are wrappers around
