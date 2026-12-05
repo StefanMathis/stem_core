@@ -531,6 +531,59 @@ impl RotCore {
         self.shape = shape;
         return Ok(());
     }
+
+    /// Returns an approximation of the core's moment of inertia about its
+    /// cylindrical axis.
+    ///
+    /// The inertia is calculated using the formula for a hollow cylinder:
+    ///
+    /// `J = 0.5 * l_ax * π * (r_a⁴ - r_i⁴) * ρ`
+    ///
+    /// where `l_ax` is the [`axial_length`](RotCore::axial_length), `r_a` is
+    /// the larger of [`RotCore::air_gap_radius`] and [`RotCore::yoke_radius`],
+    /// `r_i` is the smaller of these two values and `ρ` is the
+    /// [`mass_density`](Material::mass_density) of the
+    /// [`material`](RotCore::material).
+    ///
+    /// This simplification neglects holes inside the core caused by
+    /// [`flux_barrier`](CoreExt::flux_barrier)s and air gap shape variations.
+    ///
+    /// # Examples
+    ///
+    /// ```
+    /// use std::sync::Arc;
+    /// use approxim::assert_abs_diff_eq;
+    /// use stem_core::prelude::*;
+    ///
+    /// let core: RotCore = RotCoreBuilder {
+    ///     air_gap_radius: Length::new::<millimeter>(55.0),
+    ///     yoke_radius: Length::new::<millimeter>(30.0),
+    ///     axial_length: Length::new::<millimeter>(100.0),
+    ///     axial_coil_overhang: Length::new::<millimeter>(0.0),
+    ///     skew_angle: 0.0,
+    ///     iron_fill_factor: 1.0,
+    ///     material: Arc::new(Material::default()),
+    ///     pole_pairs: 3.try_into().expect("not zero"),
+    ///     air_gap: Box::new(PlainAirGap::default()),
+    ///     flux_barrier: None
+    /// }.try_into().expect("valid inputs");
+    ///
+    /// assert_abs_diff_eq!(
+    ///     core.inertia().eval(&[]).get::<kilogram_square_meter>(),
+    ///     0.00131,
+    ///     epsilon = 1e-6
+    /// );
+    /// ```
+    pub fn inertia(&self) -> VarQuantity<MomentOfInertia> {
+        use uom::typenum::P4;
+        return VarQuantity::from(
+            1.0 / 2.0
+                * self.axial_length()
+                * std::f64::consts::PI
+                * (self.air_gap_radius().powi(P4::new()) - self.yoke_radius().powi(P4::new()))
+                    .abs(),
+        ) * self.material().mass_density();
+    }
 }
 
 impl super::ext::private::Sealed for RotCore {}
