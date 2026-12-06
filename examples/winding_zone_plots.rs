@@ -224,10 +224,11 @@ fn plot_slotted_and_air_gap_rot() -> Result<(), Box<dyn std::error::Error>> {
         cr.paint()?;
 
         core_plain.drawable().draw(cr)?;
-        for (idx, w) in core_plain
+        for (idx, mut w) in core_plain
             .winding_zones(&CoilLayout::DoubleVertical)
             .enumerate()
         {
+            w.line_reflection([0.0, 0.0], [1.0, 0.0]);
             let text = Text {
                 text: idx.to_string(),
                 anchor: Anchor::Center,
@@ -253,6 +254,7 @@ fn plot_slotted_and_air_gap_rot() -> Result<(), Box<dyn std::error::Error>> {
             .winding_zones(&CoilLayout::DoubleVertical)
             .enumerate()
         {
+            w.line_reflection([0.0, 0.0], [1.0, 0.0]);
             w.translate([shift, 0.0]);
             let text = Text {
                 text: idx.to_string(),

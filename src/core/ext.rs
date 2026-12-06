@@ -956,7 +956,16 @@ pub trait CoreExt: Sync + Send + std::fmt::Debug + private::Sealed {
         doc = "**Doc images not enabled**. Compile docs with
         `cargo doc --features 'doc-images'` and Rust version >= 1.54."
     )]
+    ///
     /// _This image was produced with `examples/winding_zones.rs`._
+    ///
+    /// Note that the indexing order for the shown
+    /// [`RotCore`](crate::core::RotCore) is clockwise, starting at the
+    /// leftmost point on the x-axis. This convention is intentional:
+    /// if the core is cut open at this starting point and unrolled, the
+    /// resulting indexing order matches that of a
+    /// [`LinCore`](crate::core::LinCore) (see also the
+    /// [documentation of the winding zones module](crate::winding_zones)).
     ///
     /// This method forwards to [`AirGap::winding_zones`], using `self` as the
     /// second and `coil_layout` as the third argument. The
