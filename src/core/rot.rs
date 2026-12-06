@@ -478,7 +478,7 @@ impl RotCore {
     /// The image below shows a comparison between the flux barrier contours of
     /// `fb_comp` and `fb_incomp`. It is clear to see that the latter is
     /// incompatible to `rot_core` since the flux barriers intersect the shape
-    /// contour as well as each other due to the limited width of `rot_core`.
+    /// contour as well as each due to the radii being to small for `fb_incomp`.
     #[doc = ""]
     #[cfg_attr(
         feature = "doc-images",

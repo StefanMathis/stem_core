@@ -172,7 +172,7 @@ wrapper which "behaves like" a magnetic core by implementing [`CoreExt`]. Every
 method implementation looks like this:
 
 ```ignore
-fn pole_pairs(&self) -> u16 {
+fn pole_pairs(&self) -> NonZeroU16 {
     match self {
         Self::Lin(c) => (*c).pole_pairs(),
         Self::Rot(c) => (*c).pole_pairs(),
