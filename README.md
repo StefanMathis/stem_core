@@ -11,8 +11,8 @@ modify the components. -->
 [stem book]: https://stefanmathis.github.io/stem_book/
 [stem_magnet]: https://crates.io/crates/stem_magnet
 [stem_slot]: https://crates.io/crates/stem_slot
-[`LinCore`]: https://docs.rs/stem_core/0.4.2/stem_core/core/struct.LinCore.html
-[`RotCore`]: https://docs.rs/stem_core/0.4.2/stem_core/core/struct.RotCore.html
+[`LinCore`]: https://docs.rs/stem_core/0.4.2/stem_core/core/rot/struct.LinCore.html
+[`RotCore`]: https://docs.rs/stem_core/0.4.2/stem_core/core/lin/struct.RotCore.html
 [`AirGap`]: https://docs.rs/stem_core/0.4.2/stem_core/air_gap/trait.AirGap.html
 [`PlainAirGap`]: https://docs.rs/stem_core/0.4.2/stem_core/air_gap/plain/struct.PlainAirGap.html
 [`SlottedAirGap`]: https://docs.rs/stem_core/0.4.2/stem_core/air_gap/slotted/struct.SlottedAirGap.html
