@@ -720,6 +720,7 @@ deserialized into a [`RotCoreBuilder`] which is then converted via [`TryFrom`].
 
 See the docstring of [`RotCore`] for examples.
  */
+#[derive(Clone)]
 #[cfg_attr(feature = "serde", derive(Deserialize, Serialize))]
 pub struct RotCoreBuilder {
     /// Air gap radius of the core. Must be positive and not equal to

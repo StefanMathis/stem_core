@@ -437,6 +437,7 @@ deserialized into a [`LinCoreBuilder`] which is then converted via [`TryFrom`].
 
 See the docstring of [`LinCore`] for examples.
  */
+#[derive(Clone)]
 #[cfg_attr(feature = "serde", derive(Serialize, Deserialize))]
 pub struct LinCoreBuilder {
     /// Height (vertical extents) of the core. Must be positive (`height >= 0
