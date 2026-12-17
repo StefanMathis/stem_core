@@ -1,4 +1,6 @@
 /*!
+![stem][stem_logo.svg]
+
 [serialize_with_units]: https://docs.rs/dyn_quantity/latest/dyn_quantity/quantity/serde_impl/fn.serialize_with_units.html
 [dyn_quantity]: https://crates.io/crates/dyn_quantity
 [serialization and deserialization]: https://stefanmathis.github.io/stem_book/serialization_and_deserialization.html
@@ -16,13 +18,14 @@
 [`V1rFluxBarrier`]: crate::flux_barrier::V1rFluxBarrier
 [`V2rFluxBarrier`]: crate::flux_barrier::V2rFluxBarrier
 
-Magnetic core definition for stem – a Simulation Toolbox for Electric Motors. The
+Magnetic core definition for stem – a Simulation Toolbox for Electric Machines. The
 [stem book](https://stefanmathis.github.io/stem_book/) provides a comprehensive
 guide to the framework, while this crate's documentation describes its API.
 
  */
 #![cfg_attr(feature = "doc-images",
 cfg_attr(all(),
+doc = ::embed_doc_image::embed_image!("stem_logo.svg", "docs/img/stem_logo.svg"),
 doc = ::embed_doc_image::embed_image!("full_core_assembly.svg", "docs/img/full_core_assembly.svg"),
 doc = ::embed_doc_image::embed_image!("lin_air_gap_comparison.svg", "docs/img/lin_air_gap_comparison.svg"),
 doc = ::embed_doc_image::embed_image!("rot_flux_barrier_comparison.svg", "docs/img/rot_flux_barrier_comparison.svg"),
