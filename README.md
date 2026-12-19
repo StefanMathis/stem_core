@@ -14,16 +14,16 @@ modify the components. -->
 [stem book]: https://stefanmathis.github.io/stem_book/
 [stem_magnet]: https://crates.io/crates/stem_magnet
 [stem_slot]: https://crates.io/crates/stem_slot
-[`LinCore`]: https://docs.rs/stem_core/0.4.5/stem_core/core/rot/struct.LinCore.html
-[`RotCore`]: https://docs.rs/stem_core/0.4.5/stem_core/core/lin/struct.RotCore.html
-[`AirGap`]: https://docs.rs/stem_core/0.4.5/stem_core/air_gap/trait.AirGap.html
-[`PlainAirGap`]: https://docs.rs/stem_core/0.4.5/stem_core/air_gap/plain/struct.PlainAirGap.html
-[`SlottedAirGap`]: https://docs.rs/stem_core/0.4.5/stem_core/air_gap/slotted/struct.SlottedAirGap.html
-[`StraightIndentsAirGap`]: https://docs.rs/stem_core/0.4.5/stem_core/air_gap/straight_indents/struct.StraightIndentsAirGap.html
-[`FluxBarrier`]: https://docs.rs/stem_core/0.4.5/stem_core/flux_barrier/trait.FluxBarrier.html
-[`Spoke1FluxBarrier`]: https://docs.rs/stem_core/0.4.5/stem_core/flux_barrier/spoke1/struct.Spoke1FluxBarrier.html
-[`V1rFluxBarrier`]: https://docs.rs/stem_core/0.4.5/stem_core/flux_barrier/v1r/struct.V1rFluxBarrier.html
-[`V2rFluxBarrier`]: https://docs.rs/stem_core/0.4.5/stem_core/flux_barrier/v2r/struct.V2rFluxBarrier.html
+[`LinCore`]: https://docs.rs/stem_core/0.4.6/stem_core/core/rot/struct.LinCore.html
+[`RotCore`]: https://docs.rs/stem_core/0.4.6/stem_core/core/lin/struct.RotCore.html
+[`AirGap`]: https://docs.rs/stem_core/0.4.6/stem_core/air_gap/trait.AirGap.html
+[`PlainAirGap`]: https://docs.rs/stem_core/0.4.6/stem_core/air_gap/plain/struct.PlainAirGap.html
+[`SlottedAirGap`]: https://docs.rs/stem_core/0.4.6/stem_core/air_gap/slotted/struct.SlottedAirGap.html
+[`StraightIndentsAirGap`]: https://docs.rs/stem_core/0.4.6/stem_core/air_gap/straight_indents/struct.StraightIndentsAirGap.html
+[`FluxBarrier`]: https://docs.rs/stem_core/0.4.6/stem_core/flux_barrier/trait.FluxBarrier.html
+[`Spoke1FluxBarrier`]: https://docs.rs/stem_core/0.4.6/stem_core/flux_barrier/spoke1/struct.Spoke1FluxBarrier.html
+[`V1rFluxBarrier`]: https://docs.rs/stem_core/0.4.6/stem_core/flux_barrier/v1r/struct.V1rFluxBarrier.html
+[`V2rFluxBarrier`]: https://docs.rs/stem_core/0.4.6/stem_core/flux_barrier/v2r/struct.V2rFluxBarrier.html
 
 [full_core_assembly.svg]: https://raw.githubusercontent.com/StefanMathis/stem_core/refs/heads/main/docs/img/full_core_assembly.svg
 [lin_air_gap_comparison.svg]: https://raw.githubusercontent.com/StefanMathis/stem_core/refs/heads/main/docs/img/lin_air_gap_comparison.svg
@@ -36,7 +36,7 @@ Magnetic core definition for stem – a Simulation Toolbox for Electric Machines
 [stem book](https://stefanmathis.github.io/stem_book/) provides a comprehensive
 guide to the framework, while this crate's documentation describes its API.
 
-The full API documentation is available at <https://docs.rs/stem_core/0.4.5/stem_core>.
+The full API documentation is available at <https://docs.rs/stem_core/0.4.6/stem_core>.
 
 
 [stem_logo.svg]: https://raw.githubusercontent.com/StefanMathis/stem_material/refs/heads/main/docs/img/stem_logo.svg
